@@ -1,0 +1,54 @@
+# .gitignore para Cybersecurity Toolkit
+
+# Archivos temporales del sistema
+*.tmp
+*.temp
+*~
+.DS_Store
+Thumbs.db
+
+# Logs y reportes generados
+*.log
+*.out
+*Results*.txt
+*Results*.csv
+NetworkTestResults_*.txt
+PerformanceReport_*.txt
+
+# Directorios temporales de tests
+/tmp/NetworkTest_*
+/tmp/DiskTest*
+
+# Archivos de backup
+*.bak
+*.backup
+*.orig
+
+# Archivos con información sensible
+secrets.txt
+passwords.txt
+*.key
+*.pem
+
+# Archivos de configuración local
+local_config.sh
+.env
+
+# Directorios de salida
+output/
+results/
+reports/
+
+# Archivos ejecutables compilados
+*.exe
+*.bin
+
+# Archivos de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos de pruebas específicos
+test_file_*
+download_test*
